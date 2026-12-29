@@ -16,3 +16,8 @@ button:disabled{opacity:.6}
 #msg{font-weight:700;min-height:3em}
 body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:url("logo.png") center/min(85vw,560px) no-repeat;opacity:.18}
 fieldset{background:color-mix(in srgb,var(--carte) 82%,transparent)}
+[hidden]{display:none!important}
+.erreur{color:#c4271f;margin:4px 0 0;font-weight:700}.erreur:empty{display:none}
+@media(prefers-color-scheme:dark){.erreur{color:#ff8a80}}
+.second{background:transparent;color:var(--texte);border:1px solid var(--trait);margin-bottom:10px}
+#msg{min-height:0}
