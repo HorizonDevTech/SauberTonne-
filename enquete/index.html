@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enquête SauberTonne : les déchets dans votre quartier</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bacs"><i style="background:#2e9e56"></i><i style="background:#ef8a1d"></i><i style="background:#d6362f"></i></div>
+<main>
+<h1>Comment partent les déchets de votre quartier ?</h1>
+<p>Projet étudiant SauberTonne, The ICT University. 15 questions, environ 4 minutes. Aucun nom ni numéro n’est demandé.</p>
+<progress id="barre" max="14" value="0" aria-label="Avancement"></progress>
+<form id="f">
+<div id="q"></div>
+<label><input type="checkbox" required> J’ai 18 ans ou plus et j’accepte que mes réponses servent à cette étude.</label>
+<button>Envoyer mes réponses</button>
+<p id="msg" role="status"></p>
+</form>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="config.js"></script>
+<script src="questions.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
